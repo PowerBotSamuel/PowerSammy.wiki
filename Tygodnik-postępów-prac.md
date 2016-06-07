@@ -44,3 +44,10 @@ Uruchomiliśmy głowę **Samuela** wraz z sterowaniem serw odpowiadających za j
 
 ## 03.06.2016
 Połączyliśmy platformę mobilną z głową robota społecznego **Samuel**. Głowa jest w pełni sprawna oraz zasilana z akumulatorów znajdujących się w **PowerBocie**. Dodatkowo napisaliśmy skrypt odczytujący instrukcję zawartą na kodach **QR** oraz wykonujący zadany obrót robotem **PowerBot**.
+
+
+## 06.06.2016
+W dalszym ciągu udoskonalaliśmy pracę skryptu ruchu głową by współpracował z **PowerBotem** oraz by możliwe było podjeżdżanie do kodu **QR** pod kątem prostym. Jest to bardzo ważne ponieważ w przeciwnym razie błąd kątowy byłby całkowany.
+
+## 07.06.2006
+Uruchomiliśmy skaner laserowy tak aby **Samuel** mógł się ustawić prostopadle do ściany na której jest kod **QR** z dokładnością do kilku stopni. 
