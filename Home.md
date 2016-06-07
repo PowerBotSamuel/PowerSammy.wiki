@@ -1,0 +1,1 @@
+Opis projektu zespołowego: [Link](https://drive.google.com/file/d/0B9M8D_qewD6iQTZBMjFtWDUxWHM/view?usp=sharing)
